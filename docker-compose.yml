@@ -1,0 +1,9 @@
+services:
+  creator-roundtable:
+    build: .
+    container_name: creator-roundtable
+    ports:
+      - "8088:8088"
+    restart: unless-stopped
+    environment:
+      - PORT=8088

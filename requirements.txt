@@ -1,0 +1,5 @@
+# Core dependencies for Advanced Remote MCP & Async API modes
+# Примечание: api_server.py работает из коробки на стандартной библиотеке Python без pip install.
+mcp>=1.0.0
+fastapi>=0.110.0
+uvicorn>=0.28.0
